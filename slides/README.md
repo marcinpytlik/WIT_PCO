@@ -1,0 +1,3 @@
+# slides
+
+Materiały i instrukcje.

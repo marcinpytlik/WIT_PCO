@@ -1,0 +1,3 @@
+# ❓ FAQ
+
+Najczęściej zadawane pytania.
